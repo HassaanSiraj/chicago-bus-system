@@ -6,6 +6,17 @@ Rails.application.routes.draw do
   root 'bus_stops#index'
   get 'up' => 'rails/health#show', as: :rails_health_check
 
-  # Defines the root path route ("/")
-  # root "posts#index"
+  # Bus stops routes
+  get 'dashboard' => 'bus_stops#dashboard'
+  get 'most-common-stop' => 'bus_stops#most_common_stop'
+  get 'statistics' => 'bus_stops#statistics'
+  
+  # API routes
+  namespace :api do
+    namespace :v1 do
+      get 'bus_stops/longest_route' => 'bus_stops#longest_route'
+      get 'bus_stops/most_common_stop' => 'bus_stops#most_common_stop'
+      get 'bus_stops/statistics' => 'bus_stops#statistics'
+    end
+  end
 end
