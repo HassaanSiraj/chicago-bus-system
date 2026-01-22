@@ -7,7 +7,7 @@ A modern, full-stack Rails application that fetches and analyzes Chicago Transit
 - 📊 **Interactive Dashboards** - Visualize bus ridership data with modern, responsive UI
 - 🛣️ **Route Analytics** - Discover the longest bus routes and their coverage
 - 📍 **Stop Statistics** - Find the busiest intersections and most common transfer points
-- 📈 **Comprehensive Analytics** - View average boardings/alightings and route statistics
+- 📈 **Comprehensive Analytics** - View average boardings and route statistics
 - 🎨 **Modern UI** - Beautiful React components with smooth animations and hover effects
 - 🔄 **RESTful APIs** - JSON endpoints for external integrations
 - 📱 **Responsive Design** - Works seamlessly on desktop, tablet, and mobile devices
